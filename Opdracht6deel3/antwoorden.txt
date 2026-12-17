@@ -1,0 +1,4 @@
+Wat doet getElementById("productGrid")? Het zoekt de element met de id productGrid die de producten weergeeft
+Waar haalt selectedColumns zijn waarde vandaan? Bij productgrid die het waarde van de gekozen optie bevat
+Waarom verwijdert de functie eerst de bestaande row-cols-md-*-classes? Om te voorkomen dat meerdere bootstrap instellingen niet tegelijk actief zijn
+Welke class zorgt ervoor dat de grid op mobiel één kolom heeft? row-cols-1
